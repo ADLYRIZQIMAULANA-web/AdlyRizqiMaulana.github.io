@@ -563,9 +563,7 @@ nav {
     color: #6B625A;
 }
 
-/* =========================================
-   8. CONTACT SECTION & FOOTER
-========================================= */
+/* 8. CONTACT SECTION & FOOTER */
 .contact-section {
     text-align: center;
     padding: 90px 24px;
@@ -614,4 +612,43 @@ nav {
 
 .back-top:hover {
     color: #B86B4B;
+}
+
+/* 9. RESPONSIVE (Layar Tablet & HP)*/
+@media (max-width: 960px) {
+    .home,
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    nav {
+        height: auto;
+        padding: 16px 0;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        padding: 28px;
+    }
 }
