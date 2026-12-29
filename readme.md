@@ -1,16 +1,17 @@
- ADLY
+# README.md
+# Website Portofolio
+- Nama : Adly Rizqi Maulana
+- NIM : 263040008
+- Kelas : A
+- Live : https://username.github.io/itw2026_project1_[nim]/
+## Deskripsi
+Penjelasan singkat tentang website ini.
+## Desain
+- Palet warna : ... (dan alasannya)
+- Font : ... (dan alasannya)
+## Kredit aset
+- Foto hero oleh ... dari Unsplash (link)
+## AI Log (lihat Bagian 5)
 
-Introduction
-Hello! I'm Adly. Welcome to my personal portfolio website. Website ini dibuat dengan konsep gaming yang menggabungkan teknologi, kreativitas, dan desain modern.
-
- About This Website
-ADLY merupakan portfolio pribadi yang menampilkan informasi tentang diri saya,kemampuan di bidang web development.
-
-Technologies Used
-- HTML5
-- CSS3
-
-
-**Thanks for Visiting! 💚**
-
-*Created by Adly | 2026*
+## Bonus yang diklaim (lihat Bagian 8)
+- Dark mode: css/style.css, baris 120–160

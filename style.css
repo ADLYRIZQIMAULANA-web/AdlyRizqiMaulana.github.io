@@ -54,6 +54,7 @@ img {
 }
 
 /* 2.NAVBAR */
+
 header {
     position: sticky;
     top: 0;
@@ -103,8 +104,9 @@ nav {
 
 .nav-links a:hover {
     color: #2B2623;
-    background-color: #ECE4D3;
+    background-color: #DCD2BF;
 }
+
 
 /* 3.HOME */
 
@@ -396,16 +398,7 @@ nav {
     box-shadow: 0 14px 30px rgba(43, 38, 35, 0.08);
 }
 
-.skill-icon {
-    align-self: flex-start;
-    font-size: 0.85rem;
-    font-weight: 800;
-    color: #B86B4B;
-    background-color: #E8E1D7;
-    padding: 6px 12px;
-    border-radius: 8px;
-    margin-bottom: 16px;
-}
+
 
 .skill-card h3 {
     font-size: 1.2rem;
@@ -432,14 +425,6 @@ nav {
     border-radius: 14px;
 }
 
-/* Jika kamu ingin gambarnya tampil sebagai ikon kecil di sudut/atas */
-.skill-card img.skill-logo-sm {
-    width: 64px;
-    height: 64px;
-    padding: 8px;
-    margin-top: auto;
-    align-self: flex-start;
-}
 
 @media (max-width: 960px) {
     .skills-grid {
@@ -584,6 +569,7 @@ nav {
     color: #6B625A;
     max-width: 480px;
     margin: 0 auto 30px;
+
 }
 
 .footer {
@@ -612,6 +598,10 @@ nav {
 
 .back-top:hover {
     color: #B86B4B;
+}
+
+.footer .logo {
+    margin-right: 0;
 }
 
 /* 9. RESPONSIVE (Layar Tablet & HP)*/
