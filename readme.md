@@ -6,7 +6,7 @@ NIM : 263040008
 
 Kelas : A
 
-Live : https:/adlyrizqimaulana.github.io/itw2026_project1_263040008/
+Live : https://adlyrizqimaulana.github.io/itw2026_project1_263040008/
 
 Deskripsi
 Website portofolio pribadi untuk memperkenalkan diri, menampilkan kemampuan, serta mendokumentasikan proyek yang telah dan sedang dikerjakan. Website ini dibuat untuk memenuhi Tugas Besar mata kuliah Internet dan Teknologi Web semester 1.
