@@ -395,9 +395,7 @@ nav {
     font-size: 1.02rem;
 }
 
-/* =========================================
-   5. ABOUT SECTION
-========================================= */
+/* 5. ABOUT SECTION*/
 
 #about {
     border-top: 1px solid #DCD2BF;
@@ -445,9 +443,9 @@ nav {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 22px;
-    align-items: stretch; /* Semua kartu punya tinggi yang sama */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
 }
 
 .skill-card {
